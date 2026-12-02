@@ -1,0 +1,29 @@
+AI USAGE DECLARATION
+
+Sinh viên: <Họ và tên> - <MSSV>
+Bài tập: Chức năng Kết bạn (Friend Request) - Project cuối kỳ Desktop Chat System
+Ngày khai báo: <dd/mm/yyyy>
+
+1. Công cụ AI sử dụng
+Claude qua giao diện chat
+
+2. Mục đích sử dụng
+Dùng để hỗ trợ viết mã nguồn giao diện Java Swing cho màn hình Kết bạn (tìm kiếm người dùng, gửi/thu hồi lời mời, chấp nhận/từ chối lời mời, danh sách bạn bè)
+
+3. Phần do AI tạo ra
+
+Khung sườn mã nguồn của file chính(FriendRequestFrame.java)
+Gợi ý các import, các bảng màu 
+Gợi ý các hàm, các class xử lý phần gì (sendRequest, acceptRequest, refreshAll...) và hàm main
+
+4. Phần do tôi thực hiện
+
+Đọc, thực thi code theo hướng dẫn của AI kết hợp tài liệu trong lớp
+Hỏi AI chức năng này thì cần class gì và workflow của các hàm chức năng liên quan
+Quyết định bảng màu cụ thể (chọn lại những màu đã có ở bài tập màn hình trước đó)
+Chụp screenshot các trạng thái giao diện và đặt tên, sắp xếp thư mục bài nộp
+Tạo git commit log, AI_usage_declaration.txt
+Nội dung file README.md
+
+5. Cam kết
+Tôi đã đọc, hiểu và chịu trách nhiệm về toàn bộ mã nguồn nộp kèm. 
